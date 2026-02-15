@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="My Personal Portifolio">
+    <meta name="keywords" content="Personal, Personal Portifolio">
+    <meta name="author" content="Tumwebaze Israel">
+    <title>Media</title>
+    <link rel="stylesheet" href="css/media.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="nav-link">HOME</a>
+            <a href="signup.html" class="nav-link">CREATE ACCOUNT</a>
+            <a href="login.html" class="nav-link">LOGIN</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1 id="hero-header">MEDIA PAGE</h1>
+            <figure class="audio-file">
+                <p id="audio-meta">Audio Introduction</p>
+                <audio controls preload="metadata">
+                    <source src="music/Box (feat. Joshua Baraka)   AratheJay.m4a" type="audio/mp4">
+                    This audio format cannot play in your browser
+                </audio>
+                <a href="music/Box (feat. Joshua Baraka)   AratheJay.m4a" download>Download</a>
+                <figcaption>Box: Joshua Baraka</figcaption>
+            </figure>
+            <figure class="video-file">
+                <p id="video-meta">Video Introduction</p>
+                <video controls preload="metadata" width="400" height="500">
+                    <source src="video/Thanos.mp4" type="video/mp4">
+                    This video format cannot be played in your browser
+                </video>
+                <a href="video/Thanos.mp4" download>Download</a>
+                <a href="video/Ted-English.srt" download>Download Subtitle File</a>
+                <figcaption>Thanos</figcaption>
+            </figure>
+        </section>
+
+
+        <article class="description">
+            <h2 id="description-header">Why choose Izzy Music.</h2>
+            <ol>
+                <li>Its fast</li>
+                <li>Its supported in all browsers</li>
+                <li>Its portable</li>
+                <li>Its reliable</li>
+                <li>Access to your music all over all kinds of devices</li>
+                <li>Its Ad free</li>
+            </ol>
+        </article>
+
+        <section class="auth">
+            <form action="#" method="post" class="auth-form">
+                <h3>Select the Music Genre You are Interested In</h3>
+
+                    <div class="form-input">
+                        <input type="checkbox" id="international" name="musicgenre" value="international">
+                        <label for="international">International</label><br>
+                        <input type="checkbox" id="gospel" name="musicgenre" value="gospel">
+                        <label for="gospel">Gospel</label><br>
+                        <input type="checkbox" id="nigerian" name="musicgenre" value="nigerian">
+                        <label for="nigerian">Nigerian</label><br>
+                        <input type="checkbox" id="trending" name="musicgenre" value="trending">
+                        <label for="trending">Trending</label>
+                    </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn primary">Submit</button>
+                    <button type="reset" class="btn secondary">Reset</button>
+                </div>
+            </form>
+        </section>
+
+
+        <section class="content-meta">
+            <h4 id="meta-header">Share our website and help us grow.</h4>
+            <div class="meta-content">
+                <p>When you share our Music website, You help us grow due to the increasing number of visitors on our website.</p>
+                <p>When you share, You get an <strong>Ad Free</strong> music experience.</p>
+                <p>Have a great music listening and downloading experience.</p>
+                <p>Dont you see the music you want, <span id="highlight">Consider</span> reaching out to our Telegram bot which lets you listen and download the music of your choice, <strong>Just</strong> type the song title or the <strong>Artist</strong> and you receive your music in Seconds <a href="https://t.me/israel_bot">Click here</a> to access the Bot</p>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <p id="contact">For more information</p>
+                <div class="footer-nav">
+                    <nav class="footer-meta">
+                        <a href="https://t.me/l5r431" class="footer-link">Telegram</a>
+                        <a href="https://discord.com/users/l5r431" class="footer-link">Discord</a>
+                        <a href="https://github.com/l5r431" class="footer-link">Github</a>
+                        <a href="mailto:iprosper155@gmail.com" class="footer-link">Email</a>
+                        <a href="tel:0747006987" class="footer-link">Call Us</a>
+                    </nav>
+                </div>
+
+            <p id="footer-content">© Terms and Conditions apply</p>
+            <p id="footer-meta">Secured by Cloudflare</p>
+        </footer>
+    </main>
+</body>
+</html>

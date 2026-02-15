@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Israel Prospers Website">
+    <meta name="author" content="Israel Prosper">
+    <title>Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="body">
+    <header class="site-header">
+        <div class="nav-bar">
+            <nav class="nav">
+                <a href="index.html" class="nav-link">HOME</a>
+                <a href="about.html" class="nav-link">ABOUT ME</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section>
+            <div class="introduction">
+                <h2 class="content-title">I furthermore Welcome You to my Website</h2>
+                <p>Thank you for accepting the Terms and Conditions of Our Website as well as the cookies, The Authentication form below requires Information From you inorder to access the Music platform.</p>
+                <p><strong><i>Fill in the Information below to Access the Music Platform</i></strong></p>
+            </div>
+        </section>
+        <section class="auth">
+            <form action="#" method="post" class="auth-form">
+                <fieldset class="form-group">
+                    <legend><strong>Personal Information</strong></legend>
+                    <div class="input-group">
+                        <label for="fname">First Name</label><br>
+                        <input type="text"
+                        id="fname"
+                        name="fname"
+                        placeholder="First Name"
+                        required><br><br>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="lname">Last Name</label><br>
+                        <input type="text"
+                        id="lname"
+                        name="lname"
+                        placeholder="Last Name"
+                        required> <br>
+                    </div>
+
+                    <div class="input-group"><br>
+                        <label for="email">Email Address</label><br>
+                        <input type="email"
+                        id="email"
+                        name="email"
+                        placeholder="example@gmail.com"
+                        required> <br><br>
+                    </div>
+
+                    <div class="select-group">
+                        <label for="country">Country</label>
+                        <select name="country" id="country" required>
+                            <option value="" disabled selected>--select country--</option>
+                            <option value="uganda">Uganda</option>
+                            <option value="kenya">Kenya</option>
+                            <option value="rwanda">Rwanda</option>
+                            <option value="tanzania">Tanzania</option>
+                            <option value="burundi">Burundi</option>
+                        </select><br><br>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="phone">Phone Number</label><br>
+                        <input type="tel"
+                        id="phone"
+                        name="phone"
+                        pattern="[0-9]{10}"
+                        placeholder="0767987654"
+                        required>
+                    </div>
+                </fieldset>
+
+                <fieldset class="form-group">
+                    <legend><strong>Additional Information</strong></legend>
+                    <div class="radio-group">
+                        <input type="radio"
+                        id="male"
+                        name="gender"
+                        value="male" required>
+                        <label for="male">Male</label><br>
+
+                        <input type="radio"
+                        id="female"
+                        name="gender"
+                        value="female">
+                        <label for="female">Female</label><br>
+
+                        <input type="radio"
+                        id="other"
+                        name="gender"
+                        value="other">
+                        <label for="other">Prefer not to mention</label><br>
+                    </div><br>
+
+                    <div class="input-group">
+                        <label for="age"><strong>Age</strong></label><br>
+                        <input type="number"
+                        id="age"
+                        name="age"
+                        min="15"
+                        max="50" placeholder="15+" required>
+                    </div>
+
+                    <div class="checkbox-group">
+                        <h3>Skills</h3>
+                        <input type="checkbox"
+                        id="singing"
+                        name="skills"
+                        value="singing">
+                        <label for="singing">Singing</label><br>
+
+                        <input type="checkbox"
+                        id="dancing"
+                        name="skills"
+                        value="dancing">
+                        <label for="dancing">Dancing</label><br>
+
+                        <input type="checkbox"
+                        id="coding"
+                        name="skills"
+                        value="coding">
+                        <label for="coding">Coding</label><br>
+
+                        <input type="checkbox"
+                        id="programming"
+                        name="skills"
+                        value="programming">
+                        <label for="programming">Programming</label><br>
+                    </div>
+                </fieldset><br><br>
+
+                <div class="input-group">
+                    <label for="message">Optional Message to The Developers</label><br>
+                    <textarea name="message" id="message" rows="2" cols="40"></textarea>
+                </div><br><br>
+
+                <div class="form-actions">
+                    <button type="reset">Reset</button>
+                    <button type="submit">Register</button>
+                </div><br><br>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div>
+            <nav>
+                <a href="mailto:iprosper155@gmail.com">Feedback</a>
+                <a href="tel:0747006987">Contact</a>
+            </nav>
+            <p>©2026 Israel Inc. All rights reserved</p>
+        </div>
+    </footer>
+</body>
+</html>
